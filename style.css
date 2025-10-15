@@ -1,0 +1,240 @@
+/* 🌼 Font dan dasar halaman */
+body {
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #8eb1f1 0%, #64b9f1 100%);
+  color: #2d3748; /* abu tua lembut */
+  min-height: 100vh;
+}
+
+/* 🌈 Header */
+header {
+  background: linear-gradient(90deg, #4f46e5, #3b82f6);
+  color: white;
+  box-shadow: 0 4px 10px rgba(245, 241, 241, 0.15);
+  padding: 1rem 0;
+}
+
+header h1 {
+  color: #f9fafb;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: transform 0.2s ease;
+}
+
+header h1:hover {
+  transform: scale(1.05);
+}
+
+/* 🛒 Tombol keranjang */
+#cart-btn {
+  transition: transform 0.2s ease, background 0.2s ease;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+#cart-btn:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  transform: scale(1.1);
+}
+
+/* 🛍️ Kartu Produk */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.06);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px -8px rgba(0, 0, 0, 0.2);
+}
+
+/* 🖼️ Gambar produk */
+.product-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 1px solid #e5e7eb;
+  transition: opacity 0.3s ease;
+}
+
+.product-card:hover img {
+  opacity: 0.9;
+}
+
+/* 🧾 Info produk */
+.product-info {
+  padding: 1rem;
+  text-align: center;
+}
+
+.product-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e3a8a; /* biru navy lembut */
+}
+
+.product-price {
+  color: #2563eb;
+  font-weight: 700;
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+.add-to-cart-btn {
+  background: linear-gradient(90deg, #2563eb);
+  color: #ffffff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+  margin-top: 10px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background: linear-gradient(90deg, #1d4ed8, #1e40af);
+  transform: scale(1.05);
+}
+
+/* 💬 Filter & Search Box */
+#categoryFilter,
+#searchInput {
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  background-color: #ffffff;
+}
+
+#categoryFilter:focus,
+#searchInput:focus {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+  border-color: #3b82f6;
+}
+
+/* ✨ Modal Produk */
+#productModal {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  backdrop-filter: blur(3px);
+}
+
+#productModal .bg-white {
+  border-radius: 1rem;
+  animation: modal-fade 0.3s ease forwards;
+  color: #1e293b;
+}
+
+@keyframes modal-fade {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+#modal-title {
+  color: #1e3a8a;
+}
+
+#modal-product-name {
+  color: #1e293b;
+}
+
+#modal-description {
+  color: #4b5563;
+}
+
+#modal-price {
+  color: #2563eb;
+}
+
+#modal-add-to-cart {
+  background: linear-gradient(#2563eb);
+  color: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#modal-add-to-cart:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 10px rgba(59, 130, 246, 0.3);
+}
+
+/* 🧺 Modal Keranjang */
+#cartModal .bg-white {
+  border-radius: 1rem;
+  animation: cart-in 0.4s ease forwards;
+  color: #1e293b;
+}
+
+@keyframes cart-in {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+#cart-items p {
+  color: #64748b;
+}
+
+#checkoutBtn {
+  background: linear-gradient(90deg, #10b981, #059669);
+  color: #ffffff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#checkoutBtn:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 16px rgba(16, 185, 129, 0.3);
+}
+
+/* 🌟 Tombol Floating Checkout */
+#checkout-floating {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: linear-gradient(90deg, #10b981, #059669);
+  color: #ffffff;
+}
+
+#checkout-floating:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 16px rgba(16, 185, 129, 0.4);
+}
+
+/* 🔔 Toast Notification */
+.toast-notification {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: #ffffff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+  animation: toast-in 0.5s ease-out forwards;
+}
+
+.toast-notification.success {
+  background: linear-gradient(90deg, #10b981, #059669);
+}
+
+.toast-notification.error {
+  background: linear-gradient(90deg, #ef4444, #b91c1c);
+}
+
+/* 📱 Responsif */
+@media (max-width: 640px) {
+  .product-info {
+    padding: 0.8rem;
+  }
+  header h1 {
+    font-size: 1.5rem;
+  }
+}
